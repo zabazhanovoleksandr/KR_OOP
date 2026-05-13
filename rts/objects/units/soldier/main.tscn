@@ -1,0 +1,14 @@
+[gd_scene load_steps=5 format=3 uid="uid://cis2qr3ocg2l"]
+
+[ext_resource type="PackedScene" uid="uid://wa0xxlq0x7l3" path="res://objects/components/unit_circle_selection.tscn" id="1_frqwo"]
+[ext_resource type="Script" uid="uid://d38atpd8y84ws" path="res://objects/units/soldier/main.gd" id="1_ome6t"]
+[ext_resource type="PackedScene" uid="uid://dnbgmkenbd4x7" path="res://objects/components/unit_collider.tscn" id="4_qt71m"]
+[ext_resource type="Script" uid="uid://co480ji8oie6p" path="res://objects/components/unit_collider.gd" id="5_wkvtc"]
+
+[node name="Soldier" type="Node2D"]
+script = ExtResource("1_ome6t")
+
+[node name="CircleSelectionIndicator" parent="." instance=ExtResource("1_frqwo")]
+
+[node name="Collider" parent="." instance=ExtResource("4_qt71m")]
+script = ExtResource("5_wkvtc")

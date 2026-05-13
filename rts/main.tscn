@@ -1,0 +1,27 @@
+[gd_scene load_steps=7 format=3 uid="uid://b1ep7v6i1v5gu"]
+
+[ext_resource type="Script" uid="uid://ba25gmkw3f7dv" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://bl2hhlp5wjoe" path="res://systems/player/player.tscn" id="5_7mycd"]
+[ext_resource type="PackedScene" uid="uid://c54qlhaw0wv8v" path="res://systems/map/map.tscn" id="6_5vw27"]
+[ext_resource type="Script" uid="uid://dw8y5alfrc0m8" path="res://objects/components/enemy_controller.gd" id="6_7mycd"]
+[ext_resource type="Script" uid="uid://b3glvs3cn7jx4" path="res://systems/player/main.gd" id="6_272bh"]
+[ext_resource type="Script" uid="uid://c87i0aecftvwp" path="res://systems/map/main.gd" id="7_kek77"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1_0xm2m")
+
+[node name="World" type="Node2D" parent="."]
+metadata/_edit_lock_ = true
+
+[node name="Map" parent="World" instance=ExtResource("6_5vw27")]
+script = ExtResource("7_kek77")
+
+[node name="Buildings" type="Node" parent="World"]
+
+[node name="Units" type="Node" parent="World"]
+
+[node name="Player" parent="World" instance=ExtResource("5_7mycd")]
+script = ExtResource("6_272bh")
+
+[node name="EnemyController" type="Node" parent="World"]
+script = ExtResource("6_7mycd")

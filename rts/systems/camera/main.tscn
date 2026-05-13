@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://da4j7yuifmqsv"]
+
+[ext_resource type="Script" uid="uid://bv6gwagomwh78" path="res://systems/camera/main.gd" id="1_cdxdm"]
+
+[node name="RtsCamera" type="Node2D"]
+script = ExtResource("1_cdxdm")
+
+[node name="Camera2D" type="Camera2D" parent="."]

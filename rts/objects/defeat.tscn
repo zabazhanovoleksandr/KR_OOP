@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=3 uid="uid://dno1adcaw1etf"]
+
+[ext_resource type="Script" uid="uid://jnuecskdffqd" path="res://objects/exit.gd" id="1_32sp8"]
+
+[node name="Defeat" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_32sp8")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+layout_mode = 0
+offset_left = 416.0
+offset_top = 260.0
+offset_right = 752.0
+offset_bottom = 362.0
+theme_override_font_sizes/normal_font_size = 72
+text = "Defeat..."

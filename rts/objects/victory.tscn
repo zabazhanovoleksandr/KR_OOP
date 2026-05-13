@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3 uid="uid://dx7txvvxbr7ew"]
+
+[ext_resource type="Script" uid="uid://jnuecskdffqd" path="res://objects/exit.gd" id="1_7yv68"]
+
+[sub_resource type="Theme" id="Theme_cew0o"]
+
+[node name="Victory" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7yv68")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+layout_mode = 0
+offset_left = 413.0
+offset_top = 275.0
+offset_right = 730.0
+offset_bottom = 374.0
+theme = SubResource("Theme_cew0o")
+theme_override_font_sizes/normal_font_size = 72
+text = "Victory!!!"
+fit_content = true
+scroll_active = false

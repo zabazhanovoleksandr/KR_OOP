@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c54qlhaw0wv8v"]
+
+[node name="Map" type="Node"]
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+z_index = -999
+color = Color(0.0699212, 0.19137, 0.240909, 1)
+polygon = PackedVector2Array(-1000, -800, 1000, -800, 1000, 800, -1000, 800)

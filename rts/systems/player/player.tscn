@@ -1,0 +1,12 @@
+[gd_scene load_steps=4 format=3 uid="uid://bl2hhlp5wjoe"]
+
+[ext_resource type="PackedScene" uid="uid://l5mwayw1asnn" path="res://systems/selector/main.tscn" id="1_c41nt"]
+[ext_resource type="Script" uid="uid://b7alcob3qcpgt" path="res://systems/selector/main.gd" id="2_jkghd"]
+[ext_resource type="PackedScene" uid="uid://da4j7yuifmqsv" path="res://systems/camera/main.tscn" id="3_jkghd"]
+
+[node name="Player" type="Node"]
+
+[node name="Selector" parent="." instance=ExtResource("1_c41nt")]
+script = ExtResource("2_jkghd")
+
+[node name="Camera" parent="." instance=ExtResource("3_jkghd")]

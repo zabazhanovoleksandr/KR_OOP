@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://l5mwayw1asnn"]
+
+[ext_resource type="Texture2D" uid="uid://wu3ot2wrdltu" path="res://textures/selector.png" id="1_mwke6"]
+
+[node name="Selector" type="Node"]
+
+[node name="NinePatchRect" type="NinePatchRect" parent="."]
+offset_right = 12.0
+offset_bottom = 12.0
+texture = ExtResource("1_mwke6")
+patch_margin_left = 6
+patch_margin_top = 6
+patch_margin_right = 6
+patch_margin_bottom = 6
